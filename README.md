@@ -15,6 +15,7 @@
 | [`skills/acceptance-card/`](skills/acceptance-card/SKILL.md) | 验收卡：给项目定「怎么算做完」，交付前由没写这份活的人按卡查 |
 | [`skills/process-handoff/`](skills/process-handoff/SKILL.md) | 流程交接：一次一问访谈六要素，出流程卡，可存成技能或建例行 |
 | [`skills/project-foundations/`](skills/project-foundations/SKILL.md) | 项目四件套：产品原则、设计原则、安全边界与我的判断，加真相地图 |
+| [`skills/routines-menu/`](skills/routines-menu/SKILL.md) | 定时活菜单：被问「有哪些活可以定时做」时出一张 12 条现成例行的卡，勾一条才建一条 |
 
 ## 收什么
 
